@@ -1,0 +1,60 @@
+#for i in range(1,101):
+#    prnt(f"{i}. Ölçüm alndı")
+############################################################################
+#kalan =5                                   kalan değişkenine 5 değerini atıyoruz
+#while kalan >0:                            while ile kalan 0 dan büyükse True ile yapıyo
+#   print("Kalan dakka:",kalan)             print ile kalan değişkeninin istediğimiz metin ile yazıyoruz
+#   kalan = kalan -1                        kalan değişkeninden -1 çıkarıyoruz  
+#print("Fırın kapandı")                     döngü dışında Fırın kapandı yazdırıyoruz
+#
+######VEN şeması #########
+#
+#                   BAŞLA
+#                    |
+#                    V
+#                Dörtken"kalan <- 5"
+#                    |
+#                    V
+#   |---->paralel kenanr"kalan > 0?"
+#   |                 |
+#   |                DUR
+#   |                 |
+#   ---------kalan <- kalan - 1
+#                     |
+#                     V
+#            paraler kenal"Fırın kapandı"
+#                     |
+#                     V
+#                   BİTİR
+#####
+# 
+#for i in range(5,0,-1):            5 ten başlayarak 0 a kadar -1 ile 5 dan 0 a kadar
+#   print(f"{i}. Ölçüm alındı")     print ile istediğimiz metin ile yazdırıyoruz
+###########################################################################
+#yas = int(input("Yaşınızı giriniz:"))                  kullanıcıdan yaş istiyoruz
+#while yas.isdigit==false or (yas.isdigit() and int(yas)>120):         yas değişkeni isdigit ile sayimi değilmi kontrol 
+#    print("Lütfen geçerli bir yaş")                                    sayi değilse  gereli yaş girin yazar
+############################################################################
+# fidan= 40.0                fidan değişkenine 40 veriyorz
+# ay= 0                      ay değişkeni 0 
+# while fidan<= 200:         fidan küçükse 200den geçerli oluyor
+#     fidan = fidan*1.25     fidanı 1.25 katı ile çarpıyoruz
+#     ay= ay+1               ayı 1 arttırıyoruz
+# print("Geçen ayı:",ay)      ayı yazdırıyoruz
+# print("Bambunun boyu:",round(fidan,1),"Cm") bambunun boyunu yazdırıyoruz
+###
+#boy = 40.0                  boy değişkenine 40 ı atiyoruz
+#for ay in range(1,100):       ay değişkenini 1den 100e kadar geçerli tutuyoruz
+#    boy = boy*1.25            boy u 1.25 katı ile çarpıyoruz
+#    if boy > 200:              boy küçükse 200den geçerli sayar 
+#        break                break yaparak çıkar
+#print("Geçen ay",ay)            ay yazar
+#print("boy",boy)              boy yazar
+############################################################################
+# toplan=0                        toplam değişkenine 0 atar 
+# for i in range(1,101):          i 1 ile 101 arasında geçerli olur
+#     if i %2==0:                 eğer 1,101 ile arasındaki sayı mob ile 2 ye tam bölünüyorsa 
+#         toplan= toplan+i       toplamı i kadar arttırr
+#         print(f"Tam sayi{i}")       
+# print("Toplam",toplan)
+##############################################
